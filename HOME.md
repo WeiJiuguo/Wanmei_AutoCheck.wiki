@@ -4,8 +4,8 @@
 
 ### <a id="wecaht">微信通知</a>
 
-```
-sckey = "https://sc.ftqq.com/SCU104905Tbdb77148eec7db880ac49177e214495c5f0607f3eb734.send"
+```python
+sckey = {{secrets.USERID}}
 title = "打卡结果通知"
 content = response.text
 data = {
