@@ -1,9 +1,10 @@
-这里是本项目额外说明Wiki
+### 目录
 
-------
-
+- [微信通知](#抓包)  
+- [抓包](#抓包)
+-----
 ### <a id="wecaht">微信通知</a>
-1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送连接如`https://sc.ftqq.com/你的SCKEY.send`
+1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送链接如`https://sc.ftqq.com/你的SCKEY.send`
 2. 添加secret变量`URL`,内容为上一步获取的链接
 3. 将下面代码添加到`main.py`
 ```python
