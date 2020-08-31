@@ -43,6 +43,9 @@
 6. 检查结果  
 下图中`run`为服务器反馈结果
 ![](https://s1.ax1x.com/2020/08/31/dOFGa4.png)  
+
+-----
+
 ### <a id="wecaht">微信通知</a>
 1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送链接如`https://sc.ftqq.com/你的SCKEY.send`
 2. 添加secret变量`URL`,内容为上一步获取的链接
@@ -59,6 +62,8 @@ req = requests.post(sckey,data = data)
 ```
 4.在`clock.yml`中最后Run部分添加`${{secrets.URL}}`  
 👍感谢Server酱
+
+-----
 
 ### <a id="zhuabao">抓包</a>  
 待添加
