@@ -60,7 +60,8 @@ data = {
 }
 req = requests.post(sckey,data = data)
 ```
-4.在`clock.yml`中最后Run部分添加`${{secrets.URL}}`  
+
+4. 在`clock.yml`中最后Run部分添加`${{secrets.URL}}`  
 👍感谢Server酱
 
 -----
