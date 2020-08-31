@@ -1,38 +1,9 @@
 ### 目录
-
-- [微信通知](#抓包)  
+- [开始](#开始)
+- [微信通知](#微信通知)  
 - [抓包](#抓包)
 -----
-### <a id="wecaht">微信通知</a>
-1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送链接如`https://sc.ftqq.com/你的SCKEY.send`
-2. 添加secret变量`URL`,内容为上一步获取的链接
-3. 将下面代码添加到`main.py`
-```python
-sckey = input()
-title = "打卡结果通知"
-content = response.text
-data = {
-"text":title,
-"desp":content
-}
-req = requests.post(sckey,data = data)
-```
-4.在`clock.yml`中最后Run部分添加`${{secrets.URL}}`  
-👍感谢Server酱
-
-### <a id="zhuabao">抓包</a>  
-待添加
-# HAUT_autoCheck
-
-------
-
-**河南工业大学完美校园健康打卡**
-* 随机温度(36.2℃-36.8℃)🌡
-* 每天定时打卡（默认早上7点）⏱
-* 微信通知打卡结果(可选)💬
-* 基于Github Actions，完全解放你的设备的服务器。✔
-
-## 使用方法 
+### <a id="wecaht">开始</a>
 1. [Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目  
 2. 进入你的 fork 的仓库，`Settings → Secrets`,  
 ![](https://s1.ax1x.com/2020/08/31/dOFQMV.png)
@@ -72,14 +43,35 @@ req = requests.post(sckey,data = data)
 6. 检查结果  
 下图中`run`为服务器反馈结果
 ![](https://s1.ax1x.com/2020/08/31/dOFGa4.png)  
+### <a id="wecaht">微信通知</a>
+1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送链接如`https://sc.ftqq.com/你的SCKEY.send`
+2. 添加secret变量`URL`,内容为上一步获取的链接
+3. 将下面代码添加到`main.py`
+```python
+sckey = input()
+title = "打卡结果通知"
+content = response.text
+data = {
+"text":title,
+"desp":content
+}
+req = requests.post(sckey,data = data)
+```
+4.在`clock.yml`中最后Run部分添加`${{secrets.URL}}`  
+👍感谢Server酱
 
-## 额外功能
-* [微信通知](https://github.com/YooKing/HAUT_autoCheck/wiki#wechat)  
-微信推送每次打卡结果。
-![](https://s1.ax1x.com/2020/08/31/dOF0sK.jpg)
-🌞每天醒来一条推送，多么惬意！  
-* 想到什么添加什么...
+### <a id="zhuabao">抓包</a>  
+待添加
+# HAUT_autoCheck
 
-## 许可
+------
 
-本项目以 MIT 协议开源，详情请见 [LICENSE](LICENSE) 文件。
+**河南工业大学完美校园健康打卡**
+* 随机温度(36.2℃-36.8℃)🌡
+* 每天定时打卡（默认早上7点）⏱
+* 微信通知打卡结果(可选)💬
+* 基于Github Actions，完全解放你的设备的服务器。✔
+
+## 使用方法 
+
+
