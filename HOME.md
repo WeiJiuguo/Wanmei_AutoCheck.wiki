@@ -53,8 +53,14 @@
 3. 将下面代码添加到`main.py`
 ```python
 sckey = input()
-title = "打卡结果通知"
-content = response.text
+title = msg
+result = json.dumps(response.json(), sort_keys=True, indent=4, separators=(',', ': '),ensure_ascii=False)
+content = f"""
+```
+{result}
+```
+## 😀[收藏](https://github.com/YooKing/HAUT_autoCheck)此项目
+"""
 data = {
 "text":title,
 "desp":content
@@ -64,7 +70,8 @@ req = requests.post(sckey,data = data)
 
 4. 在`clock.yml`中最后Run部分添加`${{secrets.URL}}`  
 5. 推送预览：   
-![](https://s1.ax1x.com/2020/08/31/dOujyj.jpg)  
+![](https://s1.ax1x.com/2020/08/31/dOujyj.jpg)
+6.如不需要微信推送，将`main.py`中最后微信通知代码全删，`clock.yml`中最后Run部分删除`${{secrets.URL}}`。  
 👍感谢Server酱
 
 -----
