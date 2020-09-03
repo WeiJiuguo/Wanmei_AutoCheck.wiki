@@ -56,9 +56,9 @@ sckey = input()
 title = msg
 result = json.dumps(response.json(), sort_keys=True, indent=4, separators=(',', ': '),ensure_ascii=False)
 content = f"""
-[```]
+```  
 {result}
-[```]
+```  
 ## 😀[收藏](https://github.com/YooKing/HAUT_autoCheck)此项目
 """
 data = {
