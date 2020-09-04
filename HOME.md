@@ -3,7 +3,7 @@
 - [微信通知](#微信通知)  
 - [抓包](#抓包)
 -----
-### <a id="wecaht">开始</a>
+### <a id="start">开始</a>
 1. [Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目  
 2. 进入你的 fork 的仓库，`Settings → Secrets`,  
 ![](https://s1.ax1x.com/2020/08/31/dOFQMV.png)
