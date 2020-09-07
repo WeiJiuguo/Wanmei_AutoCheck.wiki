@@ -6,7 +6,7 @@
 ### <a id="start">开始</a>
 1. [Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目  
 2. 进入你的 fork 的仓库，`Settings → Secrets`,  
-![](https://s1.ax1x.com/2020/08/31/dOFQMV.png)
+![](https://s1.ax1x.com/2020/09/07/wKdZvT.png)  
 按下面表格添加12个 Secret（利用secret解决隐私问题）：  
 
 <div align=center>
