@@ -22,12 +22,10 @@
 
 </div>  
 
-3. 进一步打开`main.py`找到`sex = "男"`更改性别
+3. 创建ACtions  
+自行百度,或参考本项目
 
-4. 创建ACtions  
-自行百度
-
-5. 修改时间  
+4. 修改时间  
 打开本项目 `workflows/clock.yml` 文件，找到   
 ```
     schedule:
@@ -36,7 +34,7 @@
 此时间为国际时间，+8 可推算出:07:30,13:30,21:30  
 可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
 
-6. 检查结果  
+5. 检查结果  
 下图中`run`为服务器反馈结果
 ![](https://s1.ax1x.com/2020/08/31/dOFGa4.png)  
 
