@@ -15,16 +15,11 @@
 | :----:| :----: |
 |DEPTID|手机抓包所得|
 |TEXT|学院-专业-班级`探月工程学院-种土豆专业-种豆2020`
-|EMERGENCY|紧急联系人手机号|x
-|PHONENUM|个人手机号|
 |USERNAME|个人姓名|
 |STUNUM|学号|
 |USERID|手机抓包所得|
-|DORMNUM|宿舍门牌号|
-|HOMETOWN|籍贯|
-|PERSONNUM|身份证号|
-|HOME|详细住址 `xx路xx号xx小区`|
-|LOCAL|如`河南省-郑州市-中牟县`尽量有连字符
+|URL|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
+
 </div>  
 
 3. 进一步打开`main.py`找到`sex = "男"`更改性别
