@@ -4,7 +4,7 @@
 - [微信通知](#微信通知)
 -----
 ### <a id="start">开始</a>
-1. [Star](https://github.com/YooKing/HAUT_autoCheck/star)并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目  
+1. [Star](https://github.com/YooKing/HAUT_autoCheck/stargazers)并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目  
 2. 进入你的 fork 的仓库，`Settings → Secrets`,  
 ![](https://s1.ax1x.com/2020/09/07/wKdZvT.png)  
 按下面表格添加6个 Secret（利用secret解决隐私问题）：  
