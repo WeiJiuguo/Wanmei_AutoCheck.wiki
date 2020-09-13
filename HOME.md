@@ -52,48 +52,6 @@
 -----
 
 ### <a id="zhuabao">抓包</a>  
-需要抓取如下5个元素： 
-| Secrets| 对应|
-| :----:| :----: |
-|DEPTID|手机抓包所得|
-|TEXT|学院-专业-班级`探月工程学院-种土豆专业-种豆2020`
-|USERNAME|个人姓名|
-|STUNUM|学号|
-|USERID|手机抓包所得|
-```
-{
-  "businessType": "epmpics",
-  "method": "submitUpInfoSchool",
-  "jsonData": {
-    "deptStr": {
-      "deptid": 72180,
-      "text": "生物工程学院-生物工程-生工1803"
-    },
-    "areaStr": "{\"streetNumber\":\"\",\"street\":\"长椿路辅路\",\"district\":\"中原区\",\"city\":\"郑州市\",\"province\":\"河南省\",\"town\":\"\",\"pois\":\"河南工业大学(莲花街校区)\",\"lng\":113.55073699999632,\"lat\":34.83901196234537,\"address\":\"中原区长椿路辅路河南工业大学(莲花街校区)\",\"text\":\"河南省-郑州市\",\"code\":\"\"}",
-    "reportdate": 1599976393929,
-    "customerid": 43,
-    "deptid": 72180,
-    "source": "app",
-    "templateid": "clockSign2",
-    "stuNo": "201812010305",
-    "username": "胡顺豪",
-    "userid": 9124460,
-    "updatainfo": [
-      {
-        "propertyname": "temperature",
-        "value": "36.5"
-      },
-      {
-        "propertyname": "symptom",
-        "value": "无症状"
-      }
-    ],
-    "customerAppTypeRuleId": 147,
-    "clockState": 0
-  },
-  "token": "50be01c3-7b09-4bea-bbac-1749ec1292e0"
-}
-```
 #### 安卓
 
 ------
