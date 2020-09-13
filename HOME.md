@@ -98,7 +98,9 @@
 |USERID|"userid": `XXXXXXX`|
 
 #### 安卓
-1. 下载安装httpcanary\[[百度云](https://pan.baidu.com/s/1Yw_qkufPhnRZceXeEY4QGA)\] (提取码：yfb5)
+1. 下载安装httpcanary\[[百度云](https://pan.baidu.com/s/1Yw_qkufPhnRZceXeEY4QGA){:target="_blank"}\] (提取码：yfb5)。
+2. 安装配置好软件后，开始抓包，在完美校园上进行一次打卡，找到如下内容：  
+3. 在抓包内容下，单击*响应*→*预览*。
 ------
 
 
