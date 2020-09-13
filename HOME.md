@@ -23,7 +23,8 @@
 </div>  
 
 3. 开启ACtions  
-点`Actions`，再点I understand...
+点`Actions`，再点I understand...  
+随意在README.md加减字符，提交修改首次运行。  
 
 4. 修改时间  
 打开本项目 `workflows/clock.yml` 文件，找到   
