@@ -4,7 +4,7 @@
 - [抓包](#抓包)
 -----
 ### <a id="start">开始</a>
-1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目  
+1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
 2. 进入你的 fork 的仓库，`Settings → Secrets`,  
 ![](https://s1.ax1x.com/2020/09/07/wKdZvT.png)  
 按下面表格添加6个 Secret（利用secret解决隐私问题）：  
@@ -27,33 +27,33 @@
 随意在README.md加减字符，提交修改首次运行。  
 
 4. 修改时间  
-打开本项目 `workflows/clock.yml` 文件，找到   
+打开本项目 `workflows/clock.yml` 文件，找到：   
 ```
     schedule:
     - cron: 30 5,13,23 * * *
 ```  
-此时间为国际时间，+8 可推算出:07:30,13:30,21:30  
+此时间为国际时间，+8 可推算出:07:30,13:30,21:30,  
 可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
 
 5. 检查结果  
-下图中`run`为服务器反馈结果
+下图中`run`为服务器反馈结果：
 ![](https://s1.ax1x.com/2020/08/31/dOFGa4.png)  
 
 -----
 
 ### <a id="wecaht">微信通知</a>
-1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送链接如`https://sc.ftqq.com/你的SCKEY.send`
-2. 添加secret变量`URL`,内容为上一步获取的链接  
+1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送链接如`https://sc.ftqq.com/你的SCKEY.send`。
+2. 添加secret变量`URL`,内容为上一步获取的链接。  
 3. 推送预览：   
 ![](https://s1.ax1x.com/2020/08/31/dOujyj.jpg)  
 4. 如不需要微信推送，将`main.py`中最后微信通知代码全删，`clock.yml`中最后Run部分删除`${{secrets.URL}}`。  
-5. 👍感谢Server酱
+5. 👍感谢Server酱。
 
 -----
 
 ### <a id="zhuabao">抓包</a>  
 - 抓包数据实例如下：  
-```json
+```
 {
   "businessType": "epmpics",
   "method": "submitUpInfoSchool",
@@ -87,7 +87,7 @@
   "token": "50be01c3-7b09-4bea-bbac-1749ec1292e0"
 }
 ```
-- 以下是Secrets对应关系：  
+- 以下是Secrets<a id="relation">对应关系</a>：  
 
 | Secrets| 对应 |
 | :----:| :----: |
@@ -98,9 +98,12 @@
 |USERID|"userid": `XXXXXXX`|
 
 #### 安卓
-1. 下载安装httpcanary\[[百度云](https://pan.baidu.com/s/1Yw_qkufPhnRZceXeEY4QGA)\] (提取码：yfb5)。
+1. 下载安装httpcanary\[[百度云](https://pan.baidu.com/s/1Yw_qkufPhnRZceXeEY4QGA)\] (提取码：yfb5)。  
 2. 安装配置好软件后，开始抓包，在完美校园上进行一次打卡，找到如下内容：  
+    ![](https://s1.ax1x.com/2020/09/13/w0rRJg.png)  
 3. 在抓包内容下，单击**响应**→**预览**。
+  ![](https://s1.ax1x.com/2020/09/13/w0rHoT.png)    
+4. 根据[对应关系](#对应关系)及[开始](#开始)中的步骤2，填好Secrets。  
 ------
 
 
