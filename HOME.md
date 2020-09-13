@@ -60,7 +60,7 @@
   "jsonData": {
     "deptStr": {
       "deptid": XXXXXX,
-      "text": "XXXXX-XXXX-XXXXXX"
+      "text": "XXXXXX-XXXXXX-XXXXXX"
     },
     "areaStr": "{\"streetNumber\":\"\",\"street\":\"长椿路辅路\",\"district\":\"中原区\",\"city\":\"郑州市\",\"province\":\"河南省\",\"town\":\"\",\"pois\":\"河南工业大学(莲花街校区)\",\"lng\":113.55073699999632,\"lat\":34.83901196234537,\"address\":\"中原区长椿路辅路河南工业大学(莲花街校区)\",\"text\":\"河南省-郑州市\",\"code\":\"\"}",
     "reportdate": 1599976393929,
@@ -68,8 +68,8 @@
     "deptid": XXXXXX,
     "source": "app",
     "templateid": "clockSign2",
-    "stuNo": "XXXXX",
-    "username": "XXX",
+    "stuNo": "XXXXXX",
+    "username": "XXXXXX",
     "userid": XXXXXXX,
     "updatainfo": [
       {
