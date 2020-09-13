@@ -22,8 +22,8 @@
 
 </div>  
 
-3. 创建ACtions  
-自行百度,或参考本项目
+3. 开启ACtions  
+点`Actions`，再点I understand...
 
 4. 修改时间  
 打开本项目 `workflows/clock.yml` 文件，找到   
