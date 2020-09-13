@@ -52,8 +52,8 @@
 -----
 
 ### <a id="zhuabao">抓包</a>  
-- 抓包数据如下：  
-```
+- 抓包数据实例如下：  
+```json
 {
   "businessType": "epmpics",
   "method": "submitUpInfoSchool",
