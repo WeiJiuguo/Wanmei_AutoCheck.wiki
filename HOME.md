@@ -88,6 +88,7 @@
 }
 ```
 - 以下是Secrets对应关系：  
+
 | Secrets| 对应 |
 | :----:| :----: |
 |DEPTID|"deptid": `XXXXXX`|
@@ -95,6 +96,7 @@
 |USERNAME|个人姓名|
 |STUNUM|"stuNo": `XXXXX`|
 |USERID|"userid": `XXXXXXX`|
+
 #### 安卓
 1. 下载安装httpcanary\[[百度云](https://pan.baidu.com/s/1Yw_qkufPhnRZceXeEY4QGA)\] (提取码：yfb5)
 ------
