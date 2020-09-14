@@ -21,7 +21,6 @@
 </div>  
 
 3. 修改打卡地址   
-
 修改`main.py`中`jsons`中"areaStr"元素。
 
 4. 开启ACtions  
