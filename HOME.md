@@ -1,7 +1,7 @@
 ### 目录
 - [开始](#开始)
 - [微信通知](#微信通知)
-- [抓包](#抓包)
+- [抓包](#zhuabao)
 -----
 ### <a id="start">开始</a>
 1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
@@ -13,11 +13,9 @@
 
 | Secrets| 内容 |
 | :----:| :----: |
-|DEPTID|手机抓包所得|
-|TEXT|学院-专业-班级`探月工程学院-种土豆专业-种豆2020`
+|TEXT|班级`种豆1802`|
 |USERNAME|个人姓名|
 |STUNUM|学号|
-|USERID|手机抓包所得|
 |URL|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
 
 </div>  
@@ -31,9 +29,10 @@
 打开本项目 `workflows/clock.yml` 文件，找到：   
 ```
     schedule:
-    - cron: 30 5,13,23 * * *
+    - cron: 30 23 * * *
+    - cron: 30 5,13 * * *
 ```  
-此时间为国际时间，+8 可推算出:07:30,13:30,21:30,  
+此时间为国际时间，+8 可推算出:07:00,13:30,21:30,  
 可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
 
 6. 检查结果  
@@ -47,7 +46,7 @@
 2. 添加secret变量`URL`,内容为上一步获取的链接。  
 3. 推送预览：   
 ![](https://s1.ax1x.com/2020/08/31/dOujyj.jpg)  
-4. 如不需要微信推送，将`main.py`中最后微信通知代码全删，`clock.yml`中最后Run部分删除`${{secrets.URL}}`。  
+4. 如不需要微信推送，将`main.py`中最后微信通知函数关掉，`clock.yml`中最后Run部分删除`${{secrets.URL}}`。  
 5. 👍感谢Server酱。
 
 -----
