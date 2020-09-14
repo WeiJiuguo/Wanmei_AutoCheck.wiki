@@ -21,12 +21,13 @@
 |URL|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
 
 </div>  
-
-3. 开启ACtions  
+3. 修改打卡地址  
+修改`main.py`中`jsons`中`"areaStr"`元素。
+4. 开启ACtions  
 点`Actions`，再点I understand...  
 随意在README.md加减字符，提交修改首次运行。  
 
-4. 修改时间  
+5. 修改时间  
 打开本项目 `workflows/clock.yml` 文件，找到：   
 ```
     schedule:
@@ -35,7 +36,7 @@
 此时间为国际时间，+8 可推算出:07:30,13:30,21:30,  
 可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
 
-5. 检查结果  
+6. 检查结果  
 下图中`run`为服务器反馈结果：
 ![](https://s1.ax1x.com/2020/08/31/dOFGa4.png)  
 
