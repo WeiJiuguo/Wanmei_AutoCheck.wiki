@@ -22,7 +22,7 @@
 
 </div>  
 3. 修改打卡地址  
-修改 `main.py` 中 `main.py` 中 `"areaStr"` 元素。
+修改main.py中jsons中"areaStr"元素。
 4. 开启ACtions  
 点`Actions`，再点I understand...  
 随意在README.md加减字符，提交修改首次运行。  
