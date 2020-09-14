@@ -13,7 +13,7 @@
 
 | Secrets| 内容 |
 | :----:| :----: |
-|TEXT|学院-专业-班级`探月工程学院-种土豆专业-种豆2020`|
+|TEXT|学院-专业-班级`探月工程学院-土豆种植-土种1901`|
 |USERNAME|个人姓名|
 |STUNUM|学号|
 |URL|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
