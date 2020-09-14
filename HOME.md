@@ -19,8 +19,11 @@
 |URL|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
 
 </div>  
+
 3. 修改打卡地址   
+
 修改`main.py`中`jsons`中"areaStr"元素。
+
 4. 开启ACtions  
 点`Actions`，再点I understand...  
 随意在README.md加减字符，提交修改首次运行。  
