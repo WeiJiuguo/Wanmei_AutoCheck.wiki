@@ -28,14 +28,14 @@
 随意在README.md加减字符，提交修改首次运行。  
 
 5. 修改时间  
-    打开本项目 `workflows/clock.yml` 文件，找到：   
+打开本项目 `workflows/clock.yml` 文件，找到：   
 ```
     schedule:
     - cron: 30 23 * * *
     - cron: 30 5,13 * * *
-```  
-    此时间为国际时间，+8 可推算出:07:00,13:30,21:30,  
-    可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
+```
+此时间为国际时间，+8 可推算出:07:00,13:30,21:30,  
+可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
 
 6. 检查结果  
 下图中`run`为服务器反馈结果：
