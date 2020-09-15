@@ -48,7 +48,7 @@
 2. 添加secret变量`URL`,内容为上一步获取的链接。  
 3. 推送预览：   
 ![](https://s1.ax1x.com/2020/08/31/dOujyj.jpg)  
-4. 如不需要微信推送，将`main.py`中最后微信通知函数关掉，`clock.yml`中最后Run部分删除`${{secrets.URL}}`。  
+4. 如不需要微信推送，将`main.py`中最后微信通知函数关掉。  
 5. 👍感谢Server酱。
 
 -----
