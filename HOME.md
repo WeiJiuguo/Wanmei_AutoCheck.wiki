@@ -16,7 +16,7 @@
 |USERS|`姓名,学号,学院-专业-班级,微信推送链接`|①英文逗号②多用户只需换行，按照格式再输入一行③微信推送只需一个且要填在第一个用户后面。④如果不填推送链接，每行末尾保留逗号。|
 
 </div>
-&#8194;格式说明：  
+&emsp;&emsp;格式说明：  
 
 <div align=center>
 
@@ -28,9 +28,9 @@
 |微信推送链接|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
 
 </div>
-&#8194;示例:  
+&emsp;&emsp;示例:  
 
-&#8194;![](https://s1.ax1x.com/2020/09/23/wvxGPf.png)  
+&emsp;&emsp;![](https://s1.ax1x.com/2020/09/23/wvxGPf.png)  
 
 3. 修改打卡地址   
 修改`main.py`中`jsons`中"areaStr"元素。
@@ -46,8 +46,8 @@
     - cron: 30 23 * * *
     - cron: 30 5,13 * * *
 ```
-&#8194;此时间为国际时间，+8 可推算出:07:00,13:30,21:30,  
-&#8194;可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
+&emsp;&emsp;此时间为国际时间，+8 可推算出:07:00,13:30,21:30,  
+&emsp;&emsp;可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
 
 6. 检查结果  
 下图中`run`为服务器反馈结果：
