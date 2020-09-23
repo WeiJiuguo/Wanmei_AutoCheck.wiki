@@ -7,16 +7,26 @@
 1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
 2. 进入你的 fork 的仓库，`Settings → Secrets`,  
 ![](https://s1.ax1x.com/2020/09/13/w0sgn1.png)  
-按下面表格添加4个 Secret（利用secret解决隐私问题）：  
+添加1个 Secret（利用secret解决隐私问题）：  
 
 <div align=center>
 
-| Secrets| 内容 |
+| Secrets| 内容 |备注|
+| :----:| :----: |:----:|
+|USERS|`姓名,学号,学院-专业-班级,微信推送链接`|①英文逗号②多用户只需换行，按照格式再输入一行③微信推送只需一个且要填在第一个用户后面，后续用户不填但要在末尾保留逗号。|
+
+</div>  
+
+格式说明：  
+
+<div align=center>
+
+| 标题| 内容 |
 | :----:| :----: |
-|TEXT|学院-专业-班级`探月工程学院-土豆种植-土种1901`中间要有连字符，班级一定要填准确。|
-|USERNAME|个人姓名|
-|STUNUM|学号|
-|URL|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
+|姓名|个人姓名|
+|学号|学号|
+|学院-专业-班级|学院-专业-班级`探月工程学院-土豆种植-土种1901`中间要有连字符，班级一定要填准确。|
+|微信推送链接|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
 
 </div>  
 
@@ -45,10 +55,10 @@
 
 ### <a id="wecaht">微信通知</a>
 1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送链接如`https://sc.ftqq.com/你的SCKEY.send`。
-2. 添加secret变量`URL`,内容为上一步获取的链接。  
+2. 将此链接填入`USERS`。  
 3. 推送预览：   
 ![](https://s1.ax1x.com/2020/08/31/dOujyj.jpg)  
-4. 如不需要微信推送，将`main.py`中最后微信通知函数关掉。  
+4. 如不需要微信推送，不填推送链接即可。  
 5. 👍感谢Server酱。
 
 -----
