@@ -7,7 +7,7 @@
 1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
 2. 进入你的 fork 的仓库，`Settings → Secrets`,  
 ![](https://s1.ax1x.com/2020/09/13/w0sgn1.png)  
-添加1个 Secret（利用secret解决隐私问题）：   
+2.1 添加1个 Secret（利用secret解决隐私问题）：   
 
 <div align=center>
 
