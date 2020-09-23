@@ -7,19 +7,13 @@
 1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
 2. 进入你的 fork 的仓库，`Settings → Secrets`,  
 ![](https://s1.ax1x.com/2020/09/13/w0sgn1.png)  
-添加1个 Secret（利用secret解决隐私问题）：  
-
-<div align=center>
+添加1个 Secret（利用secret解决隐私问题）：   
 
 | Secrets| 内容 |备注|
 | :----:| :----: |:----:|
 |USERS|`姓名,学号,学院-专业-班级,微信推送链接`|①英文逗号②多用户只需换行，按照格式再输入一行③微信推送只需一个且要填在第一个用户后面，后续用户不填但要在末尾保留逗号。|
 
-</div>  
-
 格式说明：  
-
-<div align=center>
 
 | 标题| 内容 |
 | :----:| :----: |
@@ -28,7 +22,9 @@
 |学院-专业-班级|学院-专业-班级`探月工程学院-土豆种植-土种1901`中间要有连字符，班级一定要填准确。|
 |微信推送链接|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
 
-</div>  
+示例:
+
+![](https://s1.ax1x.com/2020/09/23/wvxGPf.png)
 
 3. 修改打卡地址   
 修改`main.py`中`jsons`中"areaStr"元素。
