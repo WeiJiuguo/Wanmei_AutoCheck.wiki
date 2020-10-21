@@ -71,7 +71,7 @@
 
 1. 进入你的 fork 的仓库，`Settings → Actions`,  
 ![](https://s1.ax1x.com/2020/10/21/BCSNxU.png)  
-选择disable,然后点击save即可。   
+选择`Disable Actions`,然后点击`save`即可。   
 
 ------
 
