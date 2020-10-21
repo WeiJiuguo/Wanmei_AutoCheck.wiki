@@ -1,6 +1,7 @@
 ### 目录
 - [开始](#开始)
 - [微信通知](#微信通知)
+- [关闭打卡](#off)
 - [抓包](#zhuabao)
 -----
 ### <a id="start">开始</a>
@@ -66,6 +67,13 @@
 5. 👍感谢Server酱。
 
 -----
+### <a id="off">关闭打卡</a>
+1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
+2. 进入你的 fork 的仓库，`Settings → Secrets`,  
+![](https://s1.ax1x.com/2020/09/13/w0sgn1.png)  
+添加1个 Secret（利用secret解决隐私问题）：   
+
+------
 
 ### ~~<a id="zhuabao">抓包</a>~~(本校不必抓包)  
 - 抓包数据实例如下：  
