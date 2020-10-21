@@ -70,8 +70,8 @@
 ### <a id="off">关闭打卡</a>  
 
 1. 进入你的 fork 的仓库，`Settings → Actions`,  
-![](https://s1.ax1x.com/2020/10/21/BCSNxU.png)  
-选择`Disable Actions`,然后点击`save`即可。   
+![](https://s1.ax1x.com/2020/10/21/BCSNxU.png)   
+2. 选择`Disable Actions`,然后点击`save`即可。   
 
 ------
 
