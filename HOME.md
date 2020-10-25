@@ -24,7 +24,7 @@
 
 | 标题| 内容 |
 | :----:| :----: |
-|手机号|完美校园手机号|
+|完美校园手机号|手机号|
 |密码|完美校园密码|
 |学院-专业-班级|学院-专业-班级`探月工程学院-土豆种植-土种1901`中间要有连字符，班级一定要填准确。|
 |微信推送链接|`https://sc.ftqq.com/你的SCKEY.send`(server酱)|
@@ -33,7 +33,7 @@
 
 &emsp;&emsp;示例:  
 
-&emsp;&emsp;![](https://s1.ax1x.com/2020/09/23/wvxGPf.png)  
+&emsp;&emsp;![](https://s1.ax1x.com/2020/10/25/BmoAiR.png)  
 
 3. 修改打卡地址   
 修改`main.py`中`jsons`中"areaStr"元素。
