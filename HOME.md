@@ -32,7 +32,7 @@
 
 &emsp;&emsp;示例:  
 
-&emsp;&emsp;![](https://s1.ax1x.com/2020/10/25/BmoAiR.png)  
+&emsp;&emsp;![](https://s1.ax1x.com/2020/10/30/BNMytO.png)  
 
 3. 修改打卡地址   
 修改`main.py`中`jsons`中"areaStr"元素。
@@ -53,7 +53,7 @@
 
 6. 检查结果  
 下图中`run`为服务器反馈结果：
-![](https://s1.ax1x.com/2020/08/31/dOFGa4.png)  
+![](https://s1.ax1x.com/2020/10/30/BNM6hD.png)  
 
 -----
 
@@ -61,7 +61,7 @@
 1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送SCKEY如`SCUxxxxxxxxxxx`。
 2. 将此SCKEY按照上面的说明填入`USERS`。  
 3. 推送预览：   
-![](https://s1.ax1x.com/2020/09/23/wxS8gS.png)  
+![](https://s1.ax1x.com/2020/10/30/BNMg9e.png)  
 4. 如不需要微信推送，不填推送SCKEY即可。  
 5. 👍感谢Server酱。
 
