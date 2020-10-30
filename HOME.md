@@ -58,11 +58,11 @@
 -----
 
 ### <a id="wecaht">微信通知</a>
-1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送链接如`https://sc.ftqq.com/你的SCKEY.send`。
-2. 将此链接按照上面的说明填入`USERS`。  
+1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送SCKEY如`SCUxxxxxxxxxxx`。
+2. 将此SCKEY按照上面的说明填入`USERS`。  
 3. 推送预览：   
 ![](https://s1.ax1x.com/2020/09/23/wxS8gS.png)  
-4. 如不需要微信推送，不填推送链接即可。  
+4. 如不需要微信推送，不填推送SCKEY即可。  
 5. 👍感谢Server酱。
 
 -----
