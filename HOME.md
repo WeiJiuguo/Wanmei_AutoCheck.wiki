@@ -1,5 +1,6 @@
 ### 目录
 - [开始](#开始)
+- [校内校外转换](#校内校外转换)
 - [微信通知](#微信通知)
 - [关闭打卡](#off)
 - [抓包](#zhuabao)
@@ -56,7 +57,18 @@
 ![](https://s1.ax1x.com/2020/10/30/BNM6hD.png)  
 
 -----
-
+### <a id="mark">校内校外转换</a>
+1. 首先自己在校外
+打开本项目 `main.py` 文件，找到：   
+```
+    def getUserJson(userInfo,token):
+    #随机温度(36.2~36.8)
+    a=random.uniform(36.2,36.8)
+    temperature = round(a, 1)
+    mark = 1
+```
+&emsp;&emsp;设置 `mark = 1`,表示校外打卡，第一次需要自己打卡以后不需要。  
+&emsp;&emsp;设置 `mark = 0`,表示校内打卡。
 ### <a id="wecaht">微信通知</a>
 1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送SCKEY如`SCUxxxxxxxxxxx`。
 2. 将此SCKEY按照上面的说明填入`USERS`。  
