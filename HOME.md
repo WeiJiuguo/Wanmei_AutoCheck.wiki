@@ -35,7 +35,7 @@
 
 &emsp;&emsp;![](https://s1.ax1x.com/2020/10/30/BNMytO.png)  
 
-3. 修改打卡地址   
+3. 修改校内打卡地址   
 修改`main.py`中`jsons`中"areaStr"元素。
 
 4. 开启ACtions  
