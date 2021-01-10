@@ -58,12 +58,10 @@
 
 -----
 ### <a id="mark">校内校外转换</a>
-打开本项目 `main.py` 文件，找到：   
+打开本项目 `main.py` 文件，在开头找到：   
 ```python
-    def getUserJson(userInfo,token):
-    #随机温度(36.2~36.8)
-    a=random.uniform(36.2,36.8)
-    temperature = round(a, 1)
+    def main():
+    #校内校外开关
     mark = 1
 ```
 &emsp;&emsp;设置 `mark = 1`,表示校外打卡，第一次需要自己打卡以后不需要。  
