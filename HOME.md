@@ -59,7 +59,7 @@
 -----
 ### <a id="mark">校内校外转换</a>
 打开本项目 `main.py` 文件，找到：   
-```
+```python
     def getUserJson(userInfo,token):
     #随机温度(36.2~36.8)
     a=random.uniform(36.2,36.8)
