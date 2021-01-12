@@ -136,7 +136,7 @@
 1. 下载安装httpcanary\[[百度云](https://pan.baidu.com/s/1Yw_qkufPhnRZceXeEY4QGA)\] (提取码：yfb5)。  
 2. 安装配置好软件后，开始抓包，在完美校园上进行一次打卡，找到如下内容：  
     ![](https://s1.ax1x.com/2020/09/13/w0rRJg.png)  
-3. 在抓包内容下，单击**响应**→**预览**。  
+3. 在抓包内容下，单击**请求**→**预览**。  
   ![](https://s1.ax1x.com/2020/09/13/w0rHoT.png)    
 4. 根据[对应关系](#relation)及[开始](#开始)中的步骤2，填好Secrets。  
 
