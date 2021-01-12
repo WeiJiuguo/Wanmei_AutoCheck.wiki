@@ -40,7 +40,9 @@
 
 4. 开启ACtions  
 点`Actions`，再点I understand...  
-随意在README.md加减字符，提交修改首次运行。  
+之后在`clock`Workflows找到`Enable`按妞，点击启用。 
+随意在`README.md`加减字符，提交修改首次运行。  
+
 
 5. 修改时间  
 打开本项目 `workflows/clock.yml` 文件，找到：   
