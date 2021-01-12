@@ -51,6 +51,7 @@
 ```
 &emsp;&emsp;此时间为国际时间，+8 可推算出:07:00,13:30,21:30,  
 &emsp;&emsp;可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
+&emsp;&emsp;目前Action延迟少至十几分钟，多至一个小时，请各位自行测试设定合适时间。  
 
 6. 检查结果  
 下图中`run`为服务器反馈结果：
