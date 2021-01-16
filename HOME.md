@@ -3,6 +3,7 @@
 - [校内校外转换](#mark)
 - [微信通知](#微信通知)
 - [关闭打卡](#off)
+- [部署到腾讯云](#scf)
 - [抓包](#zhuabao)
 -----
 ### <a id="start">开始</a>
@@ -82,6 +83,10 @@
 1. 进入你的 fork 的仓库，`Settings → Actions`,  
 ![](https://s1.ax1x.com/2020/10/21/BCSNxU.png)   
 2. 选择`Disable Actions`,然后点击`save`即可。   
+
+-----
+### <a id="scf">部署到腾讯云函数</a>  
+详见![HAUT_autoCheck_SCF](https://github.com/Revincx/HAUT_autoCheck_SCF)
 
 ------
 
