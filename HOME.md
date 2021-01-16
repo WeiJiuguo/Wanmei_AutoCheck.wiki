@@ -88,8 +88,8 @@
 -----
 
 ### <a id="scf">部署到腾讯云函数</a>  
-详见[HAUT_autoCheck_SCF](https://github.com/Revincx/HAUT_autoCheck_SCF)  
-[其他部署方案](https://github.com/YooKing/HAUT_autoCheck/issues/47)  
+- 腾讯云函数详见[HAUT_autoCheck_SCF](https://github.com/Revincx/HAUT_autoCheck_SCF)  
+- [其他部署方案](https://github.com/YooKing/HAUT_autoCheck/issues/47)  
 
 ------
 
