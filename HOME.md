@@ -2,6 +2,7 @@
 - [开始](#开始)
 - [校内校外转换](#mark)
 - [微信通知](#微信通知)
+- [获取deviceId](#deviceId)
 - [关闭打卡](#off)
 - [部署到腾讯云](#scf)
 - [抓包](#zhuabao)
@@ -76,8 +77,8 @@
 
 ### <a id="deviceId">获取deviceId</a>
 
-待完善
-
+待完善，先去看看issue。
+请大佬多提issue多多献策
 -----
 ### <a id="wecaht">微信通知</a>
 1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送`SCKEY`如`SCUxxxxxxxxxxx`。
