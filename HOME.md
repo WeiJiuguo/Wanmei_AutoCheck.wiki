@@ -77,8 +77,8 @@
 
 ### <a id="deviceId">获取deviceId</a>  
 
-待完善，先去看看issue。
-请大佬多提issue多多献策
+待完善，先去看看issue。请大佬们多提issue多多献策  
+
 -----
 
 ### <a id="wecaht">微信通知</a>
