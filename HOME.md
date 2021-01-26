@@ -75,12 +75,8 @@
 -----
 
 ### <a id="deviceId">获取deviceId</a>
-1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送`SCKEY`如`SCUxxxxxxxxxxx`。
-2. 将此`SCKEY`按照上面的说明填入`USERS`。  
-3. 推送预览：   
-![](https://s1.ax1x.com/2020/10/30/BNMg9e.png)  
-4. 如不需要微信推送，不填推送`SCKEY`即可。  
-5. 👍感谢Server酱。
+
+待完善
 
 -----
 ### <a id="wecaht">微信通知</a>
