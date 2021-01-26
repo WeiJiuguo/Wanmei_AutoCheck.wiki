@@ -75,11 +75,12 @@
 
 -----
 
-### <a id="deviceId">获取deviceId</a>
+### <a id="deviceId">获取deviceId</a>  
 
 待完善，先去看看issue。
 请大佬多提issue多多献策
 -----
+
 ### <a id="wecaht">微信通知</a>
 1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送`SCKEY`如`SCUxxxxxxxxxxx`。
 2. 将此`SCKEY`按照上面的说明填入`USERS`。  
