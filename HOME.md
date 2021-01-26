@@ -5,7 +5,7 @@
 - [微信通知](#微信通知)
 - [获取deviceId](#deviceId)
 - [关闭打卡](#off)
-- [部署到腾讯云](#scf)
+- [其他部署方案](#scf)
 - [抓包](#zhuabao)
 -----
 ### <a id="thanks">鸣谢</a>
@@ -103,7 +103,7 @@
 
 -----
 
-### <a id="scf">部署到腾讯云函数</a>  
+### <a id="scf">其他部署方案</a>  
 - 腾讯云函数详见[HAUT_autoCheck_SCF](https://github.com/Revincx/HAUT_autoCheck_SCF)  
 - [其他部署方案](https://github.com/YooKing/HAUT_autoCheck/issues/47)  
 
