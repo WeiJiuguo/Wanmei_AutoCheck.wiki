@@ -1,4 +1,5 @@
 ### 目录
+- [鸣谢](#thanks)
 - [开始](#开始)
 - [校内校外转换](#mark)
 - [微信通知](#微信通知)
@@ -6,6 +7,10 @@
 - [关闭打卡](#off)
 - [部署到腾讯云](#scf)
 - [抓包](#zhuabao)
+-----
+### <a id="thanks">鸣谢</a>
+* 鸣谢所有参与完美校园打卡项目的大佬们 *
+
 -----
 ### <a id="start">开始</a>
 1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
