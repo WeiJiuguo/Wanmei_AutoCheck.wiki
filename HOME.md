@@ -75,10 +75,12 @@
 8. 关闭打卡
 
   - 进入你的 fork 的仓库，`Settings → Actions`,  
-![](https://s1.ax1x.com/2020/10/21/BCSNxU.png)   
   - 选择`Disable Actions`,然后点击`save`即可。  
 -----
-
+### <a id="scf">其他部署方案</a>  
+- 腾讯云函数详见[releases](https://github.com/YooKing/HAUT_autoCheck/releases)  
+- [其他部署方案](https://github.com/YooKing/HAUT_autoCheck/issues/47)  
+-----
 ### <a id="deviceId">获取deviceId</a>  
 
 待完善，先去看看issue。请大佬们多提issue多多献策  
@@ -88,19 +90,7 @@
 ### <a id="wecaht">微信通知</a>
 1. 前往新版[Server酱](https://sct.ftqq.com/)登陆账号并绑定微信，获取推送`SendKey`如`SCTxxxxxxxxxxx`。
 2. 将此`SendKey`按照上面的说明填入`USERS`。  
-3. 推送预览：   
-![](https://s1.ax1x.com/2020/10/30/BNMg9e.png)  
-4. 如不需要微信推送，不填推送`SendKey`即可。  
-5. 👍感谢Server酱。
+3. 如不需要微信推送，不填推送`SendKey`即可。  
+4. 👍感谢Server酱。
 
 -----
-
-### <a id="scf">其他部署方案</a>  
-- 腾讯云函数详见[HAUT_autoCheck_SCF](https://github.com/Revincx/HAUT_autoCheck_SCF)  
-- [其他部署方案](https://github.com/YooKing/HAUT_autoCheck/issues/47)  
-
-
-
-
-
-
