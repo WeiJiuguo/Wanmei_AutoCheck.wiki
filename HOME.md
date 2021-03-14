@@ -33,7 +33,7 @@
 |完美校园手机号|`手机号`|
 |密码|`完美校园密码`|
 |deviceId|[如何获取deviceId](#deviceId)|
-|SCKEY|[如何获取SCKEY](#wecaht)|
+|SendKey|[如何获取SendKey](#wecaht)|
 
 </div>
 
