@@ -1,7 +1,7 @@
 ### 目录
 - [鸣谢](#thanks)
-- [部署到Github](#start)
-- [腾讯云函数及其他部署方案](#scf)
+- [开始](#start)
+- [其他部署方案](#scf)
 - [校内校外转换](#mark)
 - [微信通知](#微信通知)
 - [获取deviceId](#deviceId)
@@ -10,7 +10,8 @@
 **鸣谢所有参与完美校园打卡项目的大佬们**
 
 -----
-### <a id="start">部署到Github(现行版本未测试)</a>
+### <a id="start">开始</a>
+此方法部署到Github(现行版本未测试)
 1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
 2. 进入你的仓库，`Settings → Secrets`,   
 添加1个 Secret（利用secret解决隐私问题）：   
