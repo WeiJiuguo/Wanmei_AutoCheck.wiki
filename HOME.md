@@ -12,8 +12,7 @@
 -----
 ### <a id="start">部署到Github(现行版本未测试)</a>
 1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
-2. 进入你的仓库，`Settings → Secrets`,  
-![](https://s1.ax1x.com/2020/10/27/BMbtgJ.png)  
+2. 进入你的仓库，`Settings → Secrets`,   
 添加1个 Secret（利用secret解决隐私问题）：   
 
 <div align=center>
@@ -73,9 +72,8 @@
 ![](https://s1.ax1x.com/2020/10/30/BNM6hD.png)  
 
 8. 关闭打卡
-
-  - 进入你的 fork 的仓库，`Settings → Actions`,  
-  - 选择`Disable Actions`,然后点击`save`即可。  
+进入你的 fork 的仓库，`Settings → Actions`,  
+选择`Disable Actions`,然后点击`save`即可。  
 -----
 ### <a id="scf">其他部署方案</a>  
 - 腾讯云函数详见[releases](https://github.com/YooKing/HAUT_autoCheck/releases)  
