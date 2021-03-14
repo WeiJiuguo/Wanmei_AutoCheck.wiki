@@ -5,7 +5,6 @@
 - [校内校外转换](#mark)
 - [微信通知](#微信通知)
 - [获取deviceId](#deviceId)
-- [关闭打卡](#off)
 -----
 ### <a id="thanks">鸣谢</a>
 **鸣谢所有参与完美校园打卡项目的大佬们**
@@ -78,9 +77,9 @@
 
 7. 关闭打卡
 
-  1. 进入你的 fork 的仓库，`Settings → Actions`,  
+  - 进入你的 fork 的仓库，`Settings → Actions`,  
 ![](https://s1.ax1x.com/2020/10/21/BCSNxU.png)   
-  2. 选择`Disable Actions`,然后点击`save`即可。  
+  - 选择`Disable Actions`,然后点击`save`即可。  
 -----
 
 ### <a id="deviceId">获取deviceId</a>  
