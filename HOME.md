@@ -69,9 +69,8 @@
 -----
 
 ### <a id="mark">校内校外转换</a>
-打开本项目 `main.py` 文件，在开头找到：   
+打开本项目 `main.py` 文件，找到：   
 ```python
-    def main():
     #校内校外开关
     mark = 1
 ```
@@ -87,11 +86,11 @@
 -----
 
 ### <a id="wecaht">微信通知</a>
-1. 前往[Server酱](http://sc.ftqq.com/)登陆账号并绑定微信，获取推送`SCKEY`如`SCUxxxxxxxxxxx`。
-2. 将此`SCKEY`按照上面的说明填入`USERS`。  
+1. 前往新版[Server酱](https://sct.ftqq.com/)登陆账号并绑定微信，获取推送`SendKey`如`SCTxxxxxxxxxxx`。
+2. 将此`SendKey`按照上面的说明填入`USERS`。  
 3. 推送预览：   
 ![](https://s1.ax1x.com/2020/10/30/BNMg9e.png)  
-4. 如不需要微信推送，不填推送`SCKEY`即可。  
+4. 如不需要微信推送，不填推送`SendKey`即可。  
 5. 👍感谢Server酱。
 
 -----
@@ -107,68 +106,8 @@
 - 腾讯云函数详见[HAUT_autoCheck_SCF](https://github.com/Revincx/HAUT_autoCheck_SCF)  
 - [其他部署方案](https://github.com/YooKing/HAUT_autoCheck/issues/47)  
 
-------
 
-### ~~<a id="zhuabao">抓包</a>~~(本校不必抓包)  
-- 抓包数据实例如下：  
-```
-{
-  "businessType": "epmpics",
-  "method": "submitUpInfoSchool",
-  "jsonData": {
-    "deptStr": {
-      "deptid": XXXXXX,
-      "text": "XXXXXX-XXXXXX-XXXXXX"
-    },
-    "areaStr": "{\"streetNumber\":\"\",\"street\":\"长椿路辅路\",\"district\":\"中原区\",\"city\":\"郑州市\",\"province\":\"河南省\",\"town\":\"\",\"pois\":\"河南工业大学(莲花街校区)\",\"lng\":113.55073699999632,\"lat\":34.83901196234537,\"address\":\"中原区长椿路辅路河南工业大学(莲花街校区)\",\"text\":\"河南省-郑州市\",\"code\":\"\"}",
-    "reportdate": 1599976393929,
-    "customerid": 43,
-    "deptid": XXXXXX,
-    "source": "app",
-    "templateid": "clockSign2",
-    "stuNo": "XXXXXX",
-    "username": "XXXXXX",
-    "userid": XXXXXXX,
-    "updatainfo": [
-      {
-        "propertyname": "temperature",
-        "value": "36.5"
-      },
-      {
-        "propertyname": "symptom",
-        "value": "无症状"
-      }
-    ],
-    "customerAppTypeRuleId": 147,
-    "clockState": 0
-  },
-  "token": "50be01c3-7b09-4bea-bbac-1749ec1292e0"
-}
-```
-- 以下是Secrets<a id="relation">对应关系</a>：  
 
-| Secrets| 对应 |
-| :----:| :----: |
-|DEPTID|"deptid": `XXXXXX`|
-|TEXT|"text": `XXXXX-XXXX-XXXXXX`|
-|USERNAME|个人姓名|
-|STUNUM|"stuNo": `XXXXX`|
-|USERID|"userid": `XXXXXXX`|
-
-#### 安卓
-1. 下载安装httpcanary\[[百度云](https://pan.baidu.com/s/1Yw_qkufPhnRZceXeEY4QGA)\] (提取码：yfb5)。  
-2. 安装配置好软件后，开始抓包，在完美校园上进行一次打卡，找到如下内容：  
-    ![](https://s1.ax1x.com/2020/09/13/w0rRJg.png)  
-3. 在抓包内容下，单击**请求**→**预览**。  
-  ![](https://s1.ax1x.com/2020/09/13/w0rHoT.png)    
-4. 根据[对应关系](#relation)及[开始](#开始)中的步骤2，填好Secrets。  
-
-#### iOS
-1. 前往APPStore下载安装Stream。 
-2. 类比安卓步骤2、3，结果如下：    
- ![](https://s1.ax1x.com/2020/09/13/w065yd.png)    
-3. 根据[对应关系](#relation)及[开始](#开始)中的步骤2，填好Secrets。  
-------
 
 
 
