@@ -66,8 +66,8 @@
 
 -----
 
-### <a id="mark">校内校外转换</a>
-打开本项目 `main.py` 文件，找到：   
+7. 校内校外转换
+- 打开本项目 `main.py` 文件，找到：   
 ```python
     #校内校外开关
     mark = 1
@@ -75,7 +75,7 @@
 &emsp;&emsp;设置 `mark = 1`,表示校外打卡，第一次需要自己打卡以后不需要。  
 &emsp;&emsp;设置 `mark = 0`,表示校内打卡。
 
-7. 关闭打卡
+8. 关闭打卡
 
   - 进入你的 fork 的仓库，`Settings → Actions`,  
 ![](https://s1.ax1x.com/2020/10/21/BCSNxU.png)   
