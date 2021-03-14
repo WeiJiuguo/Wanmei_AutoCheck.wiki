@@ -1,7 +1,3 @@
-### <a id="thanks">鸣谢</a>
-**鸣谢所有参与完美校园打卡项目的大佬们**
-
------
 ### 目录
 - [鸣谢](#thanks)
 - [开始](#开始)
@@ -11,6 +7,10 @@
 - [关闭打卡](#off)
 - [其他部署方案](#scf)
 - [抓包](#zhuabao)
+-----
+### <a id="thanks">鸣谢</a>
+**鸣谢所有参与完美校园打卡项目的大佬们**
+
 -----
 ### <a id="start">开始</a>
 1. Star并[Fork](https://github.com/YooKing/HAUT_autoCheck/fork)此项目。  
