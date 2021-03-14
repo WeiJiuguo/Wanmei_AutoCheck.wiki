@@ -6,5 +6,4 @@
 - [获取deviceId](#deviceId)
 - [关闭打卡](#off)
 - [其他部署方案](#scf)
-- [抓包](#zhuabao)
 -----
