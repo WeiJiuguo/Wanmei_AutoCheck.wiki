@@ -60,20 +60,17 @@
 &emsp;&emsp;可以前往[https://crontab.guru/](https://crontab.guru/),帮助你生成任务语法。  
 &emsp;&emsp;目前`Action`延迟少至十几分钟，多至一个小时，请各位自行测试设定合适时间。  
 
-6. 检查结果  
-下图中`run`为服务器反馈结果：
-![](https://s1.ax1x.com/2020/10/30/BNM6hD.png)  
-
------
-
-7. 校内校外转换
+6. 校内校外转换
 - 打开本项目 `main.py` 文件，找到：   
 ```python
-    #校内校外开关
-    mark = 1
+    mark = 1 #或者 mark = 0
 ```
 &emsp;&emsp;设置 `mark = 1`,表示校外打卡，第一次需要自己打卡以后不需要。  
 &emsp;&emsp;设置 `mark = 0`,表示校内打卡。
+
+7. 检查结果  
+下图中`run`为服务器反馈结果：
+![](https://s1.ax1x.com/2020/10/30/BNM6hD.png)  
 
 8. 关闭打卡
 
