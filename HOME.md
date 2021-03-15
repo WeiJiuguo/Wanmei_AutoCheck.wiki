@@ -41,7 +41,7 @@
 &emsp;&emsp;![](https://s3.ax1x.com/2021/01/26/sXtkLT.png)  
 
 3. 修改校内打卡地址   
-修改`main.py`中 jsons 中 "areaStr" 元素。
+修改`index.py`中 jsons 中 "areaStr" 元素。
 
 4. 开启Actions  
 点`Actions`，再点I understand...  
@@ -60,7 +60,7 @@
 &emsp;&emsp;目前`Action`延迟少至十几分钟，多至一个小时，请各位自行测试设定合适时间。  
 
 6. 校内校外转换
-打开本项目 `main.py` 文件，找到：   
+打开本项目 `index.py` 文件，在最后函数中找到：   
 ```python
     mark = 1 #或者 mark = 0
 ```
