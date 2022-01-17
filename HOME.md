@@ -74,9 +74,10 @@ In the following figure, `run` is the server feedback result:
 - See Tencent Cloud functions for details[releases](https://github.com/YooKing/HAUT_autoCheck/releases)  
 - [Other deployment scenarios](https://github.com/YooKing/HAUT_autoCheck/issues/47)  
 -----
-### <a id="deviceId">Get deviceId</a>  
+### <a id="deviceId">Get deviceId</a>
 
-To be improved, go to the issue first.  Please give more suggestions.
+To be improved, go to the issue first.  Please give more suggestions.  
+
 -----
 
 ### <a id="wechat">Wechat notification </a>
